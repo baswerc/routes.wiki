@@ -1,0 +1,1 @@
+* Guess request content type for parsing RequestContent.
